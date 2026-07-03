@@ -1,0 +1,1120 @@
+[
+  {
+    "case_id": "DFPI-0001",
+    "complaint_text": "A California resident reported an encounter with the crypto-trading platform HyperBit Exchange, located at web.hyperbitexchange.vip. The resident was led to believe they were participating in  initial coin offerings, initial exchange offerings, as well as crypto contracts trading, and was shown account balances suggesting they had earned up to $8 million in USDT on the platform. However, when they attempted to withdraw funds, the platform’s customer support informed the resident that they needed to pay an additional $150,000 fee before their withdrawal request could be processed. Since then, the resident has not been able to withdraw any funds.",
+    "reported_scam_type": "Fraudulent Trading Platform",
+    "scam_types": [
+      "fraudulent_trading_platform"
+    ],
+    "other_scam_types": [],
+    "channels": [],
+    "tactics": [
+      "withdrawal_blocked",
+      "fake_fees"
+    ],
+    "domains": [
+      "web.hyperbitexchange.vip"
+    ],
+    "wallet_addresses": [],
+    "cryptocurrencies": [
+      "USDT"
+    ],
+    "loss_amount_usd": null,
+    "demanded_amount_usd": 150000.0
+  },
+  {
+    "case_id": "DFPI-0002",
+    "complaint_text": "A California resident reported on their experience with the crypto asset trading platform, Richminer.com.  After the resident read an article claiming the platfrom offered “passive income” through crypto mining, the resident opened an account on the platform and transferred funds. However, when the resident tried to withdraw a small amount of funds, the platform’s customer service claimed the platform’s “contract” required an additional $18,000 investment to access their investment profits. The resident did so, but the platform demanded an additional $18,000. The resident has been unable to access their funds, and the platform is no longer operational.",
+    "reported_scam_type": "Fraudulent Trading Platform | Bitcoin Mining Scam",
+    "scam_types": [
+      "fraudulent_trading_platform"
+    ],
+    "other_scam_types": [],
+    "channels": [],
+    "tactics": [
+      "withdrawal_blocked"
+    ],
+    "domains": [
+      "Richminer.com"
+    ],
+    "wallet_addresses": [],
+    "cryptocurrencies": [],
+    "loss_amount_usd": null,
+    "demanded_amount_usd": null
+  },
+  {
+    "case_id": "DFPI-0003",
+    "complaint_text": "A California resident reported being solicited online to invest on the crypto asset exchange platform, Vynectis Capital, operating at vynectiscapital.cc and vynectiscapital.com. The resident opened an account, deposited funds, and used the  the platform to trade crypto assets. After making multiple deposits and believing they were making profits, the resident attempted to withdraw funds. However, the platform demanded a “mining fee\" of $200,000. The resident paid the “mining fee” but then the platform demanded a “gateway fee” of $100,000. The resident did not pay the “gateway fee” and has been unable to recover their funds. The websites are no longer operational.",
+    "reported_scam_type": "Fraudulent Trading Platform | Investment Group Scam",
+    "scam_types": [
+      "fraudulent_trading_platform"
+    ],
+    "other_scam_types": [],
+    "channels": [],
+    "tactics": [
+      "withdrawal_blocked",
+      "fake_fees"
+    ],
+    "domains": [
+      "vynectiscapital.cc",
+      "vynectiscapital.com"
+    ],
+    "wallet_addresses": [],
+    "cryptocurrencies": [
+      "SOL"
+    ],
+    "loss_amount_usd": null,
+    "demanded_amount_usd": null
+  },
+  {
+    "case_id": "DFPI-0004",
+    "complaint_text": "A California resident reported discovering a Facebook group which claimed to make great investment returns by following trade signals. The resident then joined the WhatsApp group's chat, where an administrators offered to teach the resident cryptocurrency trading. The administrator helped the resident in opening an account and transferring funds to begin investing on the crypto asset trading platform, PolarFinancialslive.com. After investing the minimum required funds on the platform, the resident was able to withdraw a small amount. Trusting the platform, the resident deposited more funds hoping to unlock unlimited trades. But when they tried to make another withdrawal, the platform demanded that they deposit more on the platform before they could make a withdrawal. The resident did so, but the platform claimed that they did not make the investment and demanded more funds. The resident has not been able to access their funds, and the website is no longer operational.",
+    "reported_scam_type": "Fraudulent Trading Platform | Investment Group Scam",
+    "scam_types": [
+      "fraudulent_trading_platform",
+      "signal_selling",
+      "investment_group"
+    ],
+    "other_scam_types": [],
+    "channels": [
+      "whatsapp",
+      "facebook"
+    ],
+    "tactics": [
+      "withdrawal_blocked"
+    ],
+    "domains": [
+      "PolarFinancialslive.com"
+    ],
+    "wallet_addresses": [],
+    "cryptocurrencies": [],
+    "loss_amount_usd": null,
+    "demanded_amount_usd": null
+  },
+  {
+    "case_id": "DFPI-0005",
+    "complaint_text": "A California resident reported being contacted by an individual through the running/cycling app Strava. Shortly after, the individual encouraged the resident to continue communicating on the messaging platform Signal, where they were subsequently introduced to the crypto trading platform, located at Goeti.top and Goeti.site. The resident was convinced to make a small investment and gradually invested more funds as they were led to believe their account balance had grown to as much as $550,000 on the platform. The resident also indicated that the online friend repeatedly offered “loans” to increase their investment capital — an established social-engineering tactic commonly used in relationship-based investment scams. When the resident attempted to transfer funds back to their cryptocurrency brokerage account, the resident received an email from the platform claiming they needed to make a “temporary” deposit of $51,000 due to allegedly withdrawing funds in the “wrong currency”. The resident borrowed money from family members to make this payment and was told the remaining portion would be covered by the online friend through another “loan”. However, when the resident attempted another withdrawal, they were informed their account had been locked and that they would need to deposit another $30,000 to upgrade their account to the “VIP level” before any funds could be released. At this point, the resident realized the situation as a scam and reported the incident. In total, the resident lost at least $240,000 and has not been able to recover any funds from the platform.",
+    "reported_scam_type": "Fraudulent Trading Platform | Pig Butchering Scam",
+    "scam_types": [
+      "fraudulent_trading_platform",
+      "signal_selling"
+    ],
+    "other_scam_types": [],
+    "channels": [
+      "email"
+    ],
+    "tactics": [
+      "withdrawal_blocked"
+    ],
+    "domains": [
+      "Goeti.top",
+      "Goeti.site"
+    ],
+    "wallet_addresses": [],
+    "cryptocurrencies": [],
+    "loss_amount_usd": null,
+    "demanded_amount_usd": null
+  },
+  {
+    "case_id": "DFPI-0006",
+    "complaint_text": "A California resident reported being invited to an investing-focused WhatsApp group, led by an alleged investment adviser, “Charles” and his assistant, “Isabella”. Charles regularly posted stock recommendations and position sizes in the group chat, but eventually directed group members to the crypto-trading platform GOXCOINS.com to trade crypto futures contracts that promised daily returns. Under the direction of Charles and Isabella, the resident gradually invested more funds to the platform in USDC and stated they received specific instructions from the two on when and how to execute trades on the platform. After experiencing some initial gains on the platform, the resident became wary when Charles and Isabella began encouraging the resident to join the a new Whatsapp trading group, “high-net-worth[BA1.1][GL1.2]”, which required a minimum investment of $400,000. When the resident attempted to withdraw funds, the platform informed them that their withdrawal was temporarily disabled pending an “automatic security review”. When the resident brought this up to Charles, they were told they would need to make an upfront payment of 50% of the withdrawal amount before any funds could be released from the platform. At this point, the resident became suspicious of the platform and reported the incident. In total, the resident lost over $57,000 and has not been able to recover any funds. The resident reported sending funds through the Ethereum network to the following wallet address: 0x571d7fc3749212ed7e463e592d846b398491dc5b.",
+    "reported_scam_type": "Fraudulent Trading Platform | Investment Group Scam",
+    "scam_types": [
+      "fraudulent_trading_platform",
+      "investment_group"
+    ],
+    "other_scam_types": [],
+    "channels": [
+      "whatsapp"
+    ],
+    "tactics": [
+      "withdrawal_blocked"
+    ],
+    "domains": [
+      "GOXCOINS.com"
+    ],
+    "wallet_addresses": [
+      "0x571d7fc3749212ed7e463e592d846b398491dc5b"
+    ],
+    "cryptocurrencies": [
+      "ETH",
+      "USDC"
+    ],
+    "loss_amount_usd": null,
+    "demanded_amount_usd": null
+  },
+  {
+    "case_id": "DFPI-0007",
+    "complaint_text": "A Californian reported a typosquatted crypto trading platform called “VanguardTrade”, at http://user.vanguradtradeprocrm.com.  Typosquatting is a method where individuals register common misspellings, typos, or slight variations of popular domain names to lure users to malicious websites. VanguardTrade used a deliberate misspelling of an established investment management company–the Vanguard Group (at vanguard.com )–to lure victims. The victim was contacted by “Jane” and “Josh”, who referred them to an online trading group.  In the group, Jane and Josh advertised VanguardTrade, and provided group members with what appeared to be wildly successful trading signals.  For several months, the victim watched as other members reported large returns by trading based on the signals on VanguardTrade.  Eventually, the victim began trading along with the group. The victim invested $100,000 on VanguardTrade and believed they had doubled their profit after just a couple months.  Then, the victim tried to withdraw $20,000 from their account, but the site blocked them.  Jane and Josh subsequently cut contact with the victim.  The site is no longer operational.",
+    "reported_scam_type": "Fraudulent Trading Platform | Pig Butchering Scam | Imposter Scam",
+    "scam_types": [
+      "fraudulent_trading_platform",
+      "signal_selling"
+    ],
+    "other_scam_types": [],
+    "channels": [],
+    "tactics": [
+      "withdrawal_blocked"
+    ],
+    "domains": [
+      "http://user.vanguradtradeprocrm.com",
+      "vanguard.com"
+    ],
+    "wallet_addresses": [],
+    "cryptocurrencies": [
+      "ETH"
+    ],
+    "loss_amount_usd": null,
+    "demanded_amount_usd": null
+  },
+  {
+    "case_id": "DFPI-0008",
+    "complaint_text": "A California resident reported meeting an individual on a matrimony site who claimed to be a business owner from Georgia. After establishing a relationship, the Georgia friend brought up the topic in investing in crypto assets. The friend provided instructions, including over video calls, on how to open and account on coinget.finance and transfer funds to trade crypto assets. But when the victim tried to withdraw funds, the platform demanded they pay taxes and “security deposits” first. The victim has been unable to recover any funds and the website is no longer operational. All told, the victim lost nearly $75,000 on the platform.",
+    "reported_scam_type": "Fraudulent Trading Platform | Pig Butchering Scam",
+    "scam_types": [
+      "fraudulent_trading_platform"
+    ],
+    "other_scam_types": [],
+    "channels": [
+      "matrimony_site"
+    ],
+    "tactics": [
+      "withdrawal_blocked",
+      "fake_fees"
+    ],
+    "domains": [
+      "coinget.finance"
+    ],
+    "wallet_addresses": [],
+    "cryptocurrencies": [],
+    "loss_amount_usd": null,
+    "demanded_amount_usd": 75000.0
+  },
+  {
+    "case_id": "DFPI-0009",
+    "complaint_text": "Two California residents reported on their experience with the crypto asset trading platform operating at lgdbite.com. The first victim met an individual online through a dating website. At some point, the online date mentioned that they invested in cryptocurrency and made a 10% return and convinced the victim to invest. Following their date’s instructions, the victim opened an account on the platform and deposited funds to invest. At first, the victim believed that they earned profits as promised. Then, their date convinced the victim to invest additional funds on the platform and even told the victim that they would contribute money to help invest. After investing additional funds, the victim tried to withdraw funds, but the platform demanded a fee first. The victim paid, but then their date stopped communicating and they cannot recover their funds from the platform. All told the victim lost $5,000. The second victim reported meeting an individual online who taught them to use the platform to trade crypto assets. At the direction of the individual, the victim opened an account and transferred funds onto the platform to invest. At first, the victim believed they were making profitable trades. But when the victim tried to withdraw funds, the platform demanded a “25% certification fee,” and stated it would deduct $10,000 per day from the account if the “certification fee” was not paid. The victim has not been able to recover their funds from the platform, and the website is no longer operational.",
+    "reported_scam_type": "Fraudulent Trading Platform | Pig Butchering Scam",
+    "scam_types": [
+      "fraudulent_trading_platform"
+    ],
+    "other_scam_types": [],
+    "channels": [
+      "dating_app"
+    ],
+    "tactics": [
+      "withdrawal_blocked",
+      "fake_fees"
+    ],
+    "domains": [
+      "lgdbite.com"
+    ],
+    "wallet_addresses": [],
+    "cryptocurrencies": [],
+    "loss_amount_usd": null,
+    "demanded_amount_usd": null
+  },
+  {
+    "case_id": "DFPI-0010",
+    "complaint_text": "A California resident reported on their experience with the crypto asset trading platform operating at https://quantumxex.net. The resident joined a WhatsApp group and got pulled into the investment chats and discussion. Following the group’s instructions, the victim opened an account and transferred funds onto the platform. But when the victim tried to withdraw funds, the platform rejected the request and demanded payment of fees before permitting withdrawal. The victim has not recovered any funds from the platform, and the website is no longer operational.",
+    "reported_scam_type": "Investment Group Scam | Fraudulent Trading Platform",
+    "scam_types": [
+      "fraudulent_trading_platform",
+      "investment_group"
+    ],
+    "other_scam_types": [],
+    "channels": [
+      "whatsapp"
+    ],
+    "tactics": [
+      "fake_fees"
+    ],
+    "domains": [
+      "https://quantumxex.net"
+    ],
+    "wallet_addresses": [],
+    "cryptocurrencies": [],
+    "loss_amount_usd": null,
+    "demanded_amount_usd": null
+  },
+  {
+    "case_id": "DFPI-0011",
+    "complaint_text": "A California resident reported on their experience with the crypto asset trading platform operating at bhpvipai.com. An individual contacted the resident online claiming they could assist them with setting up an AI trading bot on the platform. Following the individual’s instructions, the victim opened an account on the platform and transferred crypto assets. The victim reported that they cannot withdraw their funds, and the website is no longer operational.",
+    "reported_scam_type": "Fraudulent Trading Platform",
+    "scam_types": [
+      "fraudulent_trading_platform"
+    ],
+    "other_scam_types": [],
+    "channels": [],
+    "tactics": [
+      "withdrawal_blocked"
+    ],
+    "domains": [
+      "bhpvipai.com"
+    ],
+    "wallet_addresses": [],
+    "cryptocurrencies": [],
+    "loss_amount_usd": null,
+    "demanded_amount_usd": null
+  },
+  {
+    "case_id": "DFPI-0012",
+    "complaint_text": "A California resident reported that they were the victim of an online recovery scam. The  resident was contacted by an “IT expert” online who claimed they could help recover crypto assets the resident had previously lost to an online scam. At the direction of the “IT expert,” the resident transferred crypto assets to a platform operating at h5.bitboxn.com, which the \"IT expert\" claimed was where the original scammer had sent the funds. The “IT expert” convinced the resident that, to get their crypto assets back, they needed to trade crypto assets on the platform, and that each trade would help them get their funds back. The resident believed they were making successful trades and were on track to recover the assets originally lost in the previous scam. However, the “IT expert” later informed the victim that they could only recover 30% at a time and urged the victim to deposit more money before the scammers “found out.” After the victim deposited additional funds, the platform demanded that they deposit 60% of their account balance to “verify the legitimacy of the account,” followed by additional demands for “taxes.” Despite making these payments, the victim was unable to withdraw any funds. The website is no longer operational. The victim lost more than $97,000. The DFPI urges consumers to exercise extreme caution before responding to any solicitation guaranteeing recovery of lost or stolen crypto or offering investment or financial services, especially if they ask you to pay upfront before delivering a product or service, transfer funds to an additional cryptocurrency platform, or provide personal information including account information.",
+    "reported_scam_type": "Asset Recovery Scam",
+    "scam_types": [],
+    "other_scam_types": [],
+    "channels": [],
+    "tactics": [
+      "withdrawal_blocked",
+      "fake_fees"
+    ],
+    "domains": [
+      "h5.bitboxn.com"
+    ],
+    "wallet_addresses": [],
+    "cryptocurrencies": [
+      "SOL"
+    ],
+    "loss_amount_usd": null,
+    "demanded_amount_usd": 97000.0
+  },
+  {
+    "case_id": "DFPI-0013",
+    "complaint_text": "Multiple California residents reported being approached on WhatsApp about an investment opportunity involving crypto futures trading through groups operating under the name “Legends Smart Traders Alliance” (LST). LST appears to manage multiple WhatsApp group chats; however, residents have individually reported the use of social engineering tactics, including a “Professor” figure (“Professor Bennett”), offers of investment education or trading lessons, and trading strategies that purportedly leverage AI. The residents were ultimately led to the following platforms where they were guided by the group on how to set up accounts and transfer funds: •\tIPXCOIN / IPX COIN exchange •\tIPXV-ONE •\tIPXVPRo •\tGlobaltraderalliance.com •\tm.ipxcoin.top •\thttps://m.ipxcoin.vip/ All victims encountered issues with these platforms once they attempted to withdraw funds such as demanding additional deposits in order to withdraw. All told, victims reported losing over $1.3 million.",
+    "reported_scam_type": "Investment Group Scam | Fraudulent Trading Platform",
+    "scam_types": [
+      "fraudulent_trading_platform",
+      "investment_group"
+    ],
+    "other_scam_types": [],
+    "channels": [
+      "whatsapp"
+    ],
+    "tactics": [],
+    "domains": [
+      "Globaltraderalliance.com",
+      "m.ipxcoin.top",
+      "https://m.ipxcoin.vip/"
+    ],
+    "wallet_addresses": [],
+    "cryptocurrencies": [],
+    "loss_amount_usd": null,
+    "demanded_amount_usd": null
+  },
+  {
+    "case_id": "DFPI-0014",
+    "complaint_text": "A California resident reported encountering an Instagram account offering education in crypto/options trading through “classes” hosted by a “professor” and “assistant.”  The resident was instructed to download a trading app, “STI1”, which directed users to  the crypto-based trading platform, AtlasQuant AI Trading System/STI1 at http://fandc.ai and stilwllinvestings.com, where they believed they would participate in the launch of an “FCA” token. Following the Professor’s instructions, the victim opened an account on the platform and transferred funds. But when they tried to withdraw funds from the platform, they were asked to upload photos of themselves with their ID to verify their identity. The victim has been unable to recover any funds from the platform and the app is no longer operational.",
+    "reported_scam_type": "Investment Group Scam | Fraudulent Trading Platform",
+    "scam_types": [
+      "fraudulent_trading_platform"
+    ],
+    "other_scam_types": [],
+    "channels": [
+      "instagram"
+    ],
+    "tactics": [
+      "withdrawal_blocked"
+    ],
+    "domains": [
+      "http://fandc.ai",
+      "stilwllinvestings.com"
+    ],
+    "wallet_addresses": [],
+    "cryptocurrencies": [],
+    "loss_amount_usd": null,
+    "demanded_amount_usd": null
+  },
+  {
+    "case_id": "DFPI-0015",
+    "complaint_text": "Multiple California residents reported on their encounters with Navivision Wealth Society, a group that conducted WhatsApp‑based investment classes run by “Professor” Caldwell and his assistant, Quinn. The group claimed to provide trading education and guaranteed profitable trades using signal-based and coordinated trading of crypto assets. Members were instructed to open accounts on QuaxtTop using the web address Quaxs.com, a purported Web3 crypto trading exchange. One resident reported depositing a total of $600,000 into the platform but was subsequently blocked from making any withdrawals and was repeatedly instructed to pay additional “service fees” before their funds would be released. The residents have not recovered any of the funds they invested. The website is no longer operational.",
+    "reported_scam_type": "Investment Group Scam | Fraudulent Trading Platform",
+    "scam_types": [
+      "fraudulent_trading_platform",
+      "signal_selling"
+    ],
+    "other_scam_types": [],
+    "channels": [
+      "whatsapp"
+    ],
+    "tactics": [
+      "withdrawal_blocked",
+      "fake_fees",
+      "guaranteed_returns"
+    ],
+    "domains": [
+      "Quaxs.com"
+    ],
+    "wallet_addresses": [],
+    "cryptocurrencies": [],
+    "loss_amount_usd": null,
+    "demanded_amount_usd": 600000.0
+  },
+  {
+    "case_id": "DFPI-0016",
+    "complaint_text": "A California resident reported seeing YouTube comments praising an individual named Hubb. The resident then contacted Hubb through Instagram and then WhatsApp. “Hubb” claimed to be a professional crypto trader who offered to trade on the resident’s behalf in exchange for 20 percent of profits. Following Hubb’s guidance, the resident opened an account on the crypto asset exchange operating at the web address whitebittrades.com, transferred funds, and believed they were earning profits in the account. But when they tried to withdraw funds, the platform demanded a $4,000 “Know Your Customer verification fee.” The resident paid, but the platform then demanded another fee. The victim has been unable to recover any funds and the website is no longer operational. All told, the victim lost more than $12,000 on the platform.",
+    "reported_scam_type": "Fraudulent Trading Platform",
+    "scam_types": [
+      "fraudulent_trading_platform"
+    ],
+    "other_scam_types": [],
+    "channels": [
+      "whatsapp",
+      "instagram",
+      "youtube"
+    ],
+    "tactics": [
+      "withdrawal_blocked",
+      "fake_fees"
+    ],
+    "domains": [
+      "whitebittrades.com"
+    ],
+    "wallet_addresses": [],
+    "cryptocurrencies": [],
+    "loss_amount_usd": null,
+    "demanded_amount_usd": null
+  },
+  {
+    "case_id": "DFPI-0017",
+    "complaint_text": "A California resident reported opening an account on the crypto asset exchange operating at the website www.global-assets.com. The resident believed his account had grown to around $490,000, but they were unable to make withdrawals. The website is no longer operational.",
+    "reported_scam_type": "Fraudulent Trading Platform",
+    "scam_types": [
+      "fraudulent_trading_platform"
+    ],
+    "other_scam_types": [],
+    "channels": [],
+    "tactics": [
+      "withdrawal_blocked"
+    ],
+    "domains": [
+      "www.global-assets.com"
+    ],
+    "wallet_addresses": [],
+    "cryptocurrencies": [],
+    "loss_amount_usd": null,
+    "demanded_amount_usd": null
+  },
+  {
+    "case_id": "DFPI-0018",
+    "complaint_text": "A California resident reported they met an individual named Alina online who promoted a high-yield crypto trading opportunity on the crypto asset exchange operating at the web address https://cmegroupsbin.com. Following Alina’s instructions, the victim opened an account on the exchange and transferred funds. After successfully withdrawing a small amount, the victim deposited additional funds. But when the victim tried to make another withdrawal, the platform demanded a $23,417 “processing fee.” The resident paid, but then the platform demanded additional fees for “verification”. The victim has been unable to recover their funds from the platform and the website is no longer operational.  All told, the victim lost more than $250,000.",
+    "reported_scam_type": "Fraudulent Trading Platform | Pig Butchering Scam",
+    "scam_types": [
+      "fraudulent_trading_platform"
+    ],
+    "other_scam_types": [],
+    "channels": [],
+    "tactics": [
+      "withdrawal_blocked",
+      "fake_fees"
+    ],
+    "domains": [
+      "https://cmegroupsbin.com"
+    ],
+    "wallet_addresses": [],
+    "cryptocurrencies": [],
+    "loss_amount_usd": null,
+    "demanded_amount_usd": null
+  },
+  {
+    "case_id": "DFPI-0019",
+    "complaint_text": "A California resident reported receiving an email offering free NBA non fungible tokens (NFTs). After following the link in the email to the website nbatopshot.live, the victim created an account and followed prompts on the website to sign in to their crypto wallet, believing they could claim the free NFT’s there. Instead, the individual received a notification that their wallet had been drained. The website is no longer operational. All told, the victim lost approximately $1,000.",
+    "reported_scam_type": "Fraudulent Trading Platform | Crypto Wallet Drainer Attack",
+    "scam_types": [
+      "fraudulent_trading_platform"
+    ],
+    "other_scam_types": [],
+    "channels": [
+      "email"
+    ],
+    "tactics": [],
+    "domains": [
+      "nbatopshot.live"
+    ],
+    "wallet_addresses": [],
+    "cryptocurrencies": [],
+    "loss_amount_usd": null,
+    "demanded_amount_usd": null
+  },
+  {
+    "case_id": "DFPI-0020",
+    "complaint_text": "A California resident reported on their experience with two websites related to crypto assets. First, the resident met an individual named “Dawit” online who, communicating through WhatsApp, encouraged them to invest funds through the website, robintradepremium.com. Following  Dawit's instructions, the victim opened an account and began investing. At first, with Dawit’s assistance, the victim was able to withdraw a small portion of their funds. But when they tried to withdraw a larger amount, the website demanded payment of “taxes” first. Then, Dawit stopped responding and the website is no longer operational. The victim was also contacted via Facebook Messenger by their friend Roselle who claimed they could make $10,000 on a $1,000 investment within 48 hours with no fees using the crypto asset trading platform operating at Zetreatrde.smexc.com. Following Roselle’s instructions, the victim opened an account on the platform and transferred funds. But when the victim tried to withdraw funds, the platform demanded fees. The victim later discovered a person located in Nigeria was impersonating their friend Roselle. The victim has been unable to recover their fees, and the website is no longer operational.",
+    "reported_scam_type": "Fraudulent Trading Platform",
+    "scam_types": [
+      "fraudulent_trading_platform",
+      "imposter_scam"
+    ],
+    "other_scam_types": [],
+    "channels": [
+      "whatsapp",
+      "facebook"
+    ],
+    "tactics": [
+      "withdrawal_blocked",
+      "fake_fees"
+    ],
+    "domains": [
+      "robintradepremium.com",
+      "Zetreatrde.smexc.com"
+    ],
+    "wallet_addresses": [],
+    "cryptocurrencies": [],
+    "loss_amount_usd": null,
+    "demanded_amount_usd": 1000.0
+  },
+  {
+    "case_id": "DFPI-0021",
+    "complaint_text": "A California resident reported joining the Mooathon Wealth Society online to learn about stock market investing at mooathon.com. At some point the “professor” leading the course said that stock market activity had slowed, and shifted the focus of the course to investing in crypto asset futures. The “professor” advised the resident to open an account on the “Rubypoint Trading Center” at https://rubypoint.tv and rubypoint.com, and transfer funds to invest. Following the professor’s guidance, the resident believed they were earning profits. Then, the professor’s assistant, “Tessa”, offered to give the victim $450,000 for investing if the victim contributed $50,000. The victim borrowed from family and friends and took out a loan to raise the funds. But when the victim deposited the funds on Rubypoint, the platform demanded another $50k to access their funds. The victim has been unable to recover their funds, and the website is no longer operational. All told the victim lost approximately $95,000.",
+    "reported_scam_type": "Investment Group Scam | Fraudulent Trading Platform",
+    "scam_types": [
+      "fraudulent_trading_platform"
+    ],
+    "other_scam_types": [],
+    "channels": [],
+    "tactics": [],
+    "domains": [
+      "mooathon.com",
+      "https://rubypoint.tv",
+      "rubypoint.com"
+    ],
+    "wallet_addresses": [],
+    "cryptocurrencies": [],
+    "loss_amount_usd": null,
+    "demanded_amount_usd": null
+  },
+  {
+    "case_id": "DFPI-0022",
+    "complaint_text": "A California resident reported being contacted via WhatsApp by an individual named “Sara.” Sara brought up the topic of investing in crypto assets and introduced the victim to crypto asset trading platform “XA1 Asset Optimization,” at https://h5.balletcrypto.cc.  The platform offered a points based rewards system in which  a user could earn points per transaction and redeem them for cash. Sara proposed that if the victim transferred funds to the platform, she would add in her own funds, and that once the account balance reached $100,000, the victim would be placed in a VIP group and could expect returns of 300–600 percent. Once the account reached a $100,000 balance, the victim was added to the “Wilkinson’s VIP Group.” After that, the platform introduced the victim to a “Dream Fund” program, available only to VIP members, where it would match any contribution over $100,000 . Over several months, the victim contributions exceeded that amount and at one point their account then showed a balance exceeding $1 million. Then, the platform told the victim that all funds had been lost but that it would investigate and assist with recovery. The platform also offered a $1 million “startup capital loan,” which required paying 5 percent interest upfront. The victim deposited $2,500 but was unable to withdraw any funds. The platform kept demanding more fees to make a withdrawal then stopped communicating. The victim has been unable to recover any funds, and the website is no longer operational. All told, the victim lost approximately over $260,000.",
+    "reported_scam_type": "Investment Group Scam | Fraudulent Trading Platform",
+    "scam_types": [
+      "fraudulent_trading_platform"
+    ],
+    "other_scam_types": [],
+    "channels": [
+      "whatsapp"
+    ],
+    "tactics": [
+      "withdrawal_blocked",
+      "fake_fees"
+    ],
+    "domains": [
+      "https://h5.balletcrypto.cc"
+    ],
+    "wallet_addresses": [],
+    "cryptocurrencies": [],
+    "loss_amount_usd": null,
+    "demanded_amount_usd": null
+  },
+  {
+    "case_id": "DFPI-0023",
+    "complaint_text": "A Californian reported being referred by a friend to a crypto trading site called http://hashkxjt.com.  At first, the victim deposited $1,000 in their account for trading, and then deposited another $49,000 loaned to them by the friend.  Later, the victim took out loans from their 401(k) and other sources to fund their trading. For a while, the victim was able to withdraw from their account.  However, when they tried to withdraw $50,000, the site froze the account on suspicion of money laundering.  The site said that the victim could not withdraw until they paid $30,000 to upgrade their account.  The site demanded payment within 10 days and said it would start charging interest if the payment was not made before the deadline.  The victim has not been able to recover their funds.  The site is no longer operational.",
+    "reported_scam_type": "Fraudulent Trading Platform",
+    "scam_types": [
+      "fraudulent_trading_platform"
+    ],
+    "other_scam_types": [],
+    "channels": [],
+    "tactics": [
+      "withdrawal_blocked"
+    ],
+    "domains": [
+      "http://hashkxjt.com"
+    ],
+    "wallet_addresses": [],
+    "cryptocurrencies": [],
+    "loss_amount_usd": null,
+    "demanded_amount_usd": null
+  },
+  {
+    "case_id": "DFPI-0024",
+    "complaint_text": "A California resident reports they met someone on Facebook and began a romantic relationship. At some point, the romantic partner mentioned they knew a professional analyst who provided guaranteed trading signals and asked the victim to join an crypto options trading platform operating at capitalcrypto.net.  After the victim lost a small initial deposit, the romantic partner offered to cover the loss and encouraged the victim to deposit more funds. The victim deposited more funds, and at some point, believed they had earned approximately $300,000. But when the victim tried to withdraw some funds, the platform blocked the request and demanded they pay a fee and deposit additional funds. The victim took out a loan to meet these demands. However, the website shut down, and the victim has been unable to recover any of their funds. All told, they lost more than $100,000 on the platform.",
+    "reported_scam_type": "Fraudulent Trading Platform | Romance Scam",
+    "scam_types": [
+      "fraudulent_trading_platform",
+      "signal_selling"
+    ],
+    "other_scam_types": [],
+    "channels": [
+      "facebook"
+    ],
+    "tactics": [
+      "withdrawal_blocked",
+      "fake_fees",
+      "guaranteed_returns",
+      "investment_coaching"
+    ],
+    "domains": [
+      "capitalcrypto.net"
+    ],
+    "wallet_addresses": [],
+    "cryptocurrencies": [],
+    "loss_amount_usd": null,
+    "demanded_amount_usd": null
+  },
+  {
+    "case_id": "DFPI-0025",
+    "complaint_text": "A California resident reported their experience with a crypto-based trading platform operating at creatordbcoin.cc and creatorsbwxq.cc. The platform used a “credit score” system that promised gains once an investor’s scored reached 100%. The victim deposited funds onto the platform, but has been unable to recover their funds.  The website is no longer operational. All told, the victim lost at least $8,000.",
+    "reported_scam_type": "Fraudulent Trading Platform",
+    "scam_types": [
+      "fraudulent_trading_platform"
+    ],
+    "other_scam_types": [],
+    "channels": [],
+    "tactics": [],
+    "domains": [
+      "creatordbcoin.cc",
+      "creatorsbwxq.cc"
+    ],
+    "wallet_addresses": [],
+    "cryptocurrencies": [],
+    "loss_amount_usd": null,
+    "demanded_amount_usd": null
+  },
+  {
+    "case_id": "DFPI-0026",
+    "complaint_text": "A California resident was invited to a WhatsApp chat by “Jennifer” who then introduced them to a “Senior Analyst” named Paul, who promised 30–40% returns using the crypto asset trading platform operating at cryptovaultNC.com. Following Paul’s instructions, the victim opened an account and believed their account had grown to more than $100,000. But when the victim tried to make a withdrawal, the site demanded a $50,000 payment for taxes and commission. The victim has not been able to recover any of their funds and the website is no longer operational. All told, the victim lost more than $10,000 on the platform.",
+    "reported_scam_type": "Fraudulent Trading Platform | Investment Group Scam",
+    "scam_types": [
+      "fraudulent_trading_platform"
+    ],
+    "other_scam_types": [],
+    "channels": [
+      "whatsapp"
+    ],
+    "tactics": [
+      "withdrawal_blocked",
+      "fake_fees",
+      "investment_coaching"
+    ],
+    "domains": [
+      "cryptovaultNC.com"
+    ],
+    "wallet_addresses": [],
+    "cryptocurrencies": [],
+    "loss_amount_usd": null,
+    "demanded_amount_usd": 10000.0
+  },
+  {
+    "case_id": "DFPI-0027",
+    "complaint_text": "A California resident reports on their experience with the crypto asset trading platform operating at Okrex.com and also at Okred.com. The resident deposited funds onto the platform, and believed they were trading cryptocurrency. However, the resident was unable to withdraw any of their funds from the platform and the websites are no longer operational. This is not to be confused with legitimate crypto platform, okx.com",
+    "reported_scam_type": "Fraudulent Trading Platform | Imposter Scam",
+    "scam_types": [
+      "fraudulent_trading_platform"
+    ],
+    "other_scam_types": [],
+    "channels": [],
+    "tactics": [
+      "withdrawal_blocked"
+    ],
+    "domains": [
+      "Okrex.com",
+      "Okred.com",
+      "okx.com"
+    ],
+    "wallet_addresses": [],
+    "cryptocurrencies": [],
+    "loss_amount_usd": null,
+    "demanded_amount_usd": null
+  },
+  {
+    "case_id": "DFPI-0028",
+    "complaint_text": "A California resident reports joining an online trading education platform, Darkcherries Wealth Society, at http://darkcherries.com.  An instructor introduced the victim to the EVO AI trading bot, and urged the victim to test the system and open an account at SafetyValue.com.  The victim deposited funds to the platform and traded using the bot. At some point, the victim tried to withdraw funds but was unsuccessful. The platform has since become inoperative, and the victim has been unable to recover any funds. All told, the victim lost more than $21,000 on the platform.",
+    "reported_scam_type": "Fraudulent Trading Platform | Investment Group Scam",
+    "scam_types": [
+      "fraudulent_trading_platform"
+    ],
+    "other_scam_types": [],
+    "channels": [],
+    "tactics": [
+      "withdrawal_blocked"
+    ],
+    "domains": [
+      "http://darkcherries.com",
+      "SafetyValue.com"
+    ],
+    "wallet_addresses": [],
+    "cryptocurrencies": [],
+    "loss_amount_usd": null,
+    "demanded_amount_usd": null
+  },
+  {
+    "case_id": "DFPI-0029",
+    "complaint_text": "A California resident reports using a crypto asset investment platform operating on Tasttytrade.com. The resident opened an account and began trading. At some point, they believed their account had grown to approximately $450,000. But when they tried to make a withdrawal, the platform demanded a 10% commission. The victim asked the platform to deduct the commissions from their profits, but the platform denied this request. The victim has been unable to recover any of their funds and the website is no longer operational. All told, the victim lost more than $5,000 on the platform. This is not to confused with the legitimate crypto platform, tastytrade.com",
+    "reported_scam_type": "Fraudulent Trading Platform | Imposter Scam",
+    "scam_types": [
+      "fraudulent_trading_platform"
+    ],
+    "other_scam_types": [],
+    "channels": [],
+    "tactics": [
+      "withdrawal_blocked"
+    ],
+    "domains": [
+      "Tasttytrade.com",
+      "tastytrade.com"
+    ],
+    "wallet_addresses": [],
+    "cryptocurrencies": [],
+    "loss_amount_usd": null,
+    "demanded_amount_usd": null
+  },
+  {
+    "case_id": "DFPI-0030",
+    "complaint_text": "A California resident was approached through LinkedIn by “Yuli” who said she worked for a large computer chip manufacturer and was financially successful. At some point, Yuli suggested moving their conversations over to WhatsApp and eventually brought up to the topic of investing in crypto assets, claiming she had an uncle who worked for a large financial firm. Yuli claimed her uncle had access to proprietary AI software that could pinpoint the exact time to purchase bitcoin trading contracts, and shared screenshots of transactions where she made $100,000 in one trade. Yuli instructed the resident on how to open an account on the crypto asset trading platform operating at IDEXBSC.com, and guided the resident through the process of transferring funds to the platform. The victim later received a fraud alert from the platform and tried to withdraw their invested funds, only to be told they could not do so unless they first paid a fee to the platform. The victim has been unable to recover their funds from the platform and the website is no longer operational. All told the resident lost at least $2,000 on the platform. The victim reports sending their ETH to 0xDb7673086A83cA24435524e0E4B86316855c4ba.",
+    "reported_scam_type": "Fraudulent Trading Platform | Pig Butchering Scam",
+    "scam_types": [
+      "fraudulent_trading_platform"
+    ],
+    "other_scam_types": [],
+    "channels": [
+      "whatsapp",
+      "linkedin"
+    ],
+    "tactics": [
+      "withdrawal_blocked",
+      "fake_fees"
+    ],
+    "domains": [
+      "IDEXBSC.com"
+    ],
+    "wallet_addresses": [],
+    "cryptocurrencies": [
+      "ETH"
+    ],
+    "loss_amount_usd": null,
+    "demanded_amount_usd": null
+  },
+  {
+    "case_id": "DFPI-0031",
+    "complaint_text": "A California resident joined a WhatsApp group run by “Mike,” who introduced crypto trading to the resident through the crypto asset trading platform operating on www.tonwek.com and its associated app. After successfully depositing and withdrawing a small amount of funds from the platform, the resident continued to fund their account and believed that they were earning profits from crypto assets trading. But when the resident tried to withdraw the full balance, the platform said their account was frozen and demanded a 15% deposit to lift the freeze, allegedly related to anti-money laundering. The victim has not been able to recovered their funds and the website is no longer operational. The victim was also asked to provide their Social Security Number to the platform. All told, they lost about $52,000 on the platform.",
+    "reported_scam_type": "Fraudulent Trading Platform | Investment Group Scam",
+    "scam_types": [
+      "fraudulent_trading_platform",
+      "investment_group"
+    ],
+    "other_scam_types": [],
+    "channels": [
+      "whatsapp"
+    ],
+    "tactics": [
+      "withdrawal_blocked"
+    ],
+    "domains": [
+      "www.tonwek.com"
+    ],
+    "wallet_addresses": [],
+    "cryptocurrencies": [],
+    "loss_amount_usd": null,
+    "demanded_amount_usd": null
+  },
+  {
+    "case_id": "DFPI-0032",
+    "complaint_text": "A California resident reports using BMC Markets, a crypto asset investment platform operating on bmcmarkets.com that claimed to offer large daily profits. The resident opened an account to invest, but when they tried withdraw funds, the site demanded the resident to pay a commision and capital gains tax before it would allow them to withdraw any funds. The resident paid the fees but has not been able to recover their funds, and the website is no longer operational.  All told, the resident lost about $50,000 on the platform.",
+    "reported_scam_type": "Fraudulent Trading Platform | Investment Group Scam",
+    "scam_types": [
+      "fraudulent_trading_platform"
+    ],
+    "other_scam_types": [],
+    "channels": [],
+    "tactics": [
+      "withdrawal_blocked",
+      "fake_fees"
+    ],
+    "domains": [
+      "bmcmarkets.com"
+    ],
+    "wallet_addresses": [],
+    "cryptocurrencies": [],
+    "loss_amount_usd": null,
+    "demanded_amount_usd": 50000.0
+  },
+  {
+    "case_id": "DFPI-0033",
+    "complaint_text": "A California resident reports using crypto asset trading platform operating at glidz.com which promised daily returns of 2.2%–2.7% through AI-based trading. The resident opened an account and began trading. After several trading cycles, the account balance grew to approximately $75,000.00. During the last cycle, the platform demanded a deposit of $200,000 to continue trading. When the resident refused, the platform threatened to freeze the account unless an additional deposit equal to the current balance was made. The victim also had to provide personal identifying information, including a verified email and a copy of their California driver’s license. The victim has not been able to recover any of their funds and the website is no longer operational. All told, they lost more than $55,000 on the platform.",
+    "reported_scam_type": "Fraudulent Trading Platform | AI Investment Scam",
+    "scam_types": [
+      "fraudulent_trading_platform"
+    ],
+    "other_scam_types": [],
+    "channels": [
+      "email"
+    ],
+    "tactics": [],
+    "domains": [
+      "glidz.com"
+    ],
+    "wallet_addresses": [],
+    "cryptocurrencies": [],
+    "loss_amount_usd": null,
+    "demanded_amount_usd": null
+  },
+  {
+    "case_id": "DFPI-0034",
+    "complaint_text": "A Californian reports they received a WhatsApp invitation to learn about “intelligent investing” through a program called EXT 8.0, run by a “Professor Govan”.  The victim was contacted by “Lee”, who said she was Professor Govan’s “assistant”. Lee said that Govan would teach investors about trading cryptocurrency and would give them real-time market analysis and AI-generated trading signals.  Lee encouraged the victim to create an account on Stride Exchange, operating at http://strideex.com, to participate in a 3-day trading trial.  Lee also provided the victim a link to what was represented as an educational site, at http://extractionedu.com. The victim deposited $5,000  and was told they made modest profits.  At the end of the trial, the victim was invited to join a “structured investment group\", promising returns of 1000% to 5000% within 90 days in exchange for a $50,000.00 investment.  Based on this, the victim invested another $45,000 to join the group. After that, the group invited the victim to join an even higher tier that required a $300,000 balance to access to an “AI auto-trading bot”.  When the victim expressed reservation, the group encouraged them to liquidate other assets to come up with the money. The victim declined to invest any more money. The victim has been unable to recover any of their funds from the exchange and the websites are now down. All told, they lost more than $50,000.",
+    "reported_scam_type": "Fraudulent Trading Platform | Investment Group Scam",
+    "scam_types": [
+      "fraudulent_trading_platform",
+      "signal_selling",
+      "investment_group"
+    ],
+    "other_scam_types": [],
+    "channels": [
+      "whatsapp"
+    ],
+    "tactics": [],
+    "domains": [
+      "http://strideex.com",
+      "http://extractionedu.com"
+    ],
+    "wallet_addresses": [],
+    "cryptocurrencies": [],
+    "loss_amount_usd": null,
+    "demanded_amount_usd": null
+  },
+  {
+    "case_id": "DFPI-0035",
+    "complaint_text": "A Californian reports on their experience with a crypto asset trading platform operating on multiple websites, including cdappofficial.cc and appscrowdinmedias.cc.  The victim traded crypto assets on these platforms and believed their account had generated healthy profits. But when the victim tried to withdraw funds, the site blocked the request and demanded a payment of $124,000 to prove they weren’t laundering money. In response, the victim changed the wallet address associated with their account, but the site froze the account and demanded another $124,000 to unfreeze it.  The site also demanded a “green channel” fee ($198,000) and told the victim they had to prepay taxes on their account gains ($139,000).  After making these payments, the victim tried again to withdraw their account funds, but the site again blocked it, demanding an additional $399,000 in fees, telling the victim that if they did not pay, their account would be forfeited.  The victim has been unable to recover any of their funds from the platform and all the websites are no longer operational. All told, they lost more than $840,000.",
+    "reported_scam_type": "Fraudulent Trading Platform | Imposter Scam",
+    "scam_types": [
+      "fraudulent_trading_platform"
+    ],
+    "other_scam_types": [],
+    "channels": [],
+    "tactics": [
+      "withdrawal_blocked",
+      "fake_fees"
+    ],
+    "domains": [
+      "cdappofficial.cc",
+      "appscrowdinmedias.cc"
+    ],
+    "wallet_addresses": [],
+    "cryptocurrencies": [],
+    "loss_amount_usd": null,
+    "demanded_amount_usd": 840000.0
+  },
+  {
+    "case_id": "DFPI-0036",
+    "complaint_text": "A Californian reports they were invited to a WhatsApp chat group called “Onchain Crypto Mining Pool” by someone named “Maria”.  Group members touted their high returns on crypto investments on a crypto asset trading platform operating at http://web3bats.top to lure the victim onto the site. The victim created an account on the site and invested $50,000.  For a few days, the victim believed they were earning massive returns as their balance had apparently grown to more than $800,000.  But when the victim tried to withdraw, the site blocked the withdrawal and demanded a $100,000 payment.  When the victim balked at this fee, the site told the victim they could pay $30,000 to withdraw a lesser amount.  After the victim sent the $30,000, the site demanded another $21,000 before it would allow a withdrawal.  After the victim refused to pay this fee, the site demanded the victim to pay $10,000 within 48 hours, or their account would be lost.  The victim has been unable to recover their funds from the platform and the website is no longer operational.",
+    "reported_scam_type": "Fraudulent Trading Platform | Investment Group Scam",
+    "scam_types": [
+      "fraudulent_trading_platform"
+    ],
+    "other_scam_types": [],
+    "channels": [
+      "whatsapp"
+    ],
+    "tactics": [
+      "withdrawal_blocked",
+      "fake_fees"
+    ],
+    "domains": [
+      "http://web3bats.top"
+    ],
+    "wallet_addresses": [],
+    "cryptocurrencies": [],
+    "loss_amount_usd": null,
+    "demanded_amount_usd": null
+  },
+  {
+    "case_id": "DFPI-0037",
+    "complaint_text": "A Californian reports on their experience with SDI Partners (SDI) aka Seider Digital Intelligence.  SDI contacted the victim on WhatsApp, claiming their AI-drive trading technology could generate a 13% monthly return and lured the victim to create an account and deposit funds at https:///sdi.partners.  The victim deposited $3,000 on the platform but has not been able to recovery any of their funds.  The website is no longer operational.",
+    "reported_scam_type": "Fraudulent Trading Platform",
+    "scam_types": [
+      "fraudulent_trading_platform"
+    ],
+    "other_scam_types": [],
+    "channels": [
+      "whatsapp"
+    ],
+    "tactics": [],
+    "domains": [
+      "sdi.partners"
+    ],
+    "wallet_addresses": [],
+    "cryptocurrencies": [],
+    "loss_amount_usd": null,
+    "demanded_amount_usd": null
+  },
+  {
+    "case_id": "DFPI-0038",
+    "complaint_text": "A Californian reports they sent money to what they believed was a crypto asset trading site, operating at http://6ixmarkets.com.  After the victim sent money, the site was deactivated.  The victim reports that the following addresses are associated with the site: -\tbc1q9agxhndhmcnc0m03z7lksdcplv8evrmvqx6fnu -\tbc1qtyek092h779hkn6pxvnsyhl8ere068fjtdx3x8 -\t16EJrNahdEGJ4FPXZmShp6PQhX3dX45CQV",
+    "reported_scam_type": "Fraudulent Trading Platform",
+    "scam_types": [
+      "fraudulent_trading_platform"
+    ],
+    "other_scam_types": [],
+    "channels": [],
+    "tactics": [],
+    "domains": [
+      "http://6ixmarkets.com"
+    ],
+    "wallet_addresses": [
+      "bc1q9agxhndhmcnc0m03z7lksdcplv8evrmvqx6fnu",
+      "bc1qtyek092h779hkn6pxvnsyhl8ere068fjtdx3x8",
+      "16EJrNahdEGJ4FPXZmShp6PQhX3dX45CQV"
+    ],
+    "cryptocurrencies": [],
+    "loss_amount_usd": null,
+    "demanded_amount_usd": null
+  },
+  {
+    "case_id": "DFPI-0039",
+    "complaint_text": "A California resident reports joining Digital Finance Research Institute (DFR), operating at dfr-corp.com, for free training in stock and cryptocurrency investing, for which the resident received DFR tokens and small amounts of Bitcoin for joining. The resident was later invited to participate in a new program called AI Matrix Futures Trading Beta Test. As a reward for joining the program, the resident received $300 to trade on the crypto asset trading platform, EverardBurke, which promised $1,000 in profits.  The platform informed the resident that they would receive the profit after returning the initial $300. Later, the victim enrolled in another program called DFR’s Strategic Partnership Program—a three-month investment contract which promised a 15% return. The victim used their savings and took out personal loans to enroll. Two weeks before the contract ended, a DFR representative demanded that the victim pay a 15% service fee from outside funds in order to access their account balance and informed the victim that they couldn’t use their account balance to pay the service fee. The victim has been unable to recover their funds from the platform, and the website is inoperative. All told, the victim ultimately lost about $148,000.",
+    "reported_scam_type": "Fraudulent Trading Platform | Investment Group Scam",
+    "scam_types": [
+      "fraudulent_trading_platform"
+    ],
+    "other_scam_types": [],
+    "channels": [],
+    "tactics": [
+      "fake_fees"
+    ],
+    "domains": [
+      "dfr-corp.com"
+    ],
+    "wallet_addresses": [],
+    "cryptocurrencies": [],
+    "loss_amount_usd": null,
+    "demanded_amount_usd": null
+  },
+  {
+    "case_id": "DFPI-0040",
+    "complaint_text": "A California resident reports on their experience with, Hoyo Mining Inc., a cloud mining platform that promised daily returns. The victim deposited funds on http://Hoyomining.com but the website went offline.  The victim has not been able to recover their funds and the website is no longer operational. All told the victim lost more than $8,000.",
+    "reported_scam_type": "Fraudulent Trading Platform",
+    "scam_types": [
+      "fraudulent_trading_platform"
+    ],
+    "other_scam_types": [],
+    "channels": [],
+    "tactics": [],
+    "domains": [
+      "http://Hoyomining.com"
+    ],
+    "wallet_addresses": [],
+    "cryptocurrencies": [],
+    "loss_amount_usd": null,
+    "demanded_amount_usd": null
+  },
+  {
+    "case_id": "DFPI-0041",
+    "complaint_text": "A Californian reports being targeted by an imposter scam involving two online individuals, who falsely claimed to represent TD Securities and TD Cowen–both legitimate financial services companies.  The victim was invited online by Ethan and Isabella who claimed to work for TD Securities to join the \"TD-Cowen\" trading team operating on the website https://pc.atkmh.com. The victim opened an account and deposited over $12,000 in USDT on https://pc.atkmh.com. Eventually, the victim was unable to withdraw their funds from the platform and the website is no longer operational. All told, they lost more than $12,000.",
+    "reported_scam_type": "Fraudulent Trading Platform | Imposter Scam",
+    "scam_types": [
+      "fraudulent_trading_platform"
+    ],
+    "other_scam_types": [],
+    "channels": [],
+    "tactics": [
+      "withdrawal_blocked"
+    ],
+    "domains": [
+      "https://pc.atkmh.com",
+      "https://pc.atkmh.com"
+    ],
+    "wallet_addresses": [],
+    "cryptocurrencies": [
+      "ETH",
+      "USDT"
+    ],
+    "loss_amount_usd": null,
+    "demanded_amount_usd": null
+  },
+  {
+    "case_id": "DFPI-0042",
+    "complaint_text": "A California resident reports on their experience with the crypto asset trading platform Coxoshop.com. The resident opened an account on the platform and believed they were trading crypto asset contracts. But when they tried to withdraw some of their funds, the platform demanded they pay $15,000 in “taxes.” The resident did not pay the tax and has been unable to withdraw their funds. The website is no longer operational.",
+    "reported_scam_type": "Fraudulent Trading Platform",
+    "scam_types": [
+      "fraudulent_trading_platform"
+    ],
+    "other_scam_types": [],
+    "channels": [],
+    "tactics": [
+      "withdrawal_blocked",
+      "fake_fees"
+    ],
+    "domains": [
+      "Coxoshop.com"
+    ],
+    "wallet_addresses": [],
+    "cryptocurrencies": [],
+    "loss_amount_usd": null,
+    "demanded_amount_usd": 15000.0
+  },
+  {
+    "case_id": "DFPI-0043",
+    "complaint_text": "A California resident reports that they joined an online group called “Alpha Trading Club”. The group encouraged members to use the crypto asset trading platform operating at Best-Trade.app. The group claimed it would provide trade signals to its members and could guarantee returns if members used the platform’s “VIP” service. Following the group’s instructions, the victim invested funds onto the fraudulent platform and signed up for the “VIP” service and over time watched their account value rise significantly. But when they tried to withdraw funds, the platform demanded a 7% “fee” first. The resident didn’t pay the fee and has been unable to recover any of their funds from the platform. The website is no longer operational.",
+    "reported_scam_type": "Fraudulent Trading Platform | Investment Group Scam",
+    "scam_types": [
+      "fraudulent_trading_platform",
+      "signal_selling"
+    ],
+    "other_scam_types": [],
+    "channels": [],
+    "tactics": [
+      "withdrawal_blocked",
+      "fake_fees"
+    ],
+    "domains": [
+      "Best-Trade.app"
+    ],
+    "wallet_addresses": [],
+    "cryptocurrencies": [],
+    "loss_amount_usd": null,
+    "demanded_amount_usd": null
+  },
+  {
+    "case_id": "DFPI-0044",
+    "complaint_text": "A California resident reports meeting someone on LinkedIn, who later asked to move the conversation over to WhatsApp. At some point, the individual brought up the topic of investing in crypto assets, and introduced the victim to a crypto asset trading platform operating at Toplomarketcn.com. Following the individual’s instructions, the resident invested a small amount of funds, and believed they had made a profit. Based on this, the resident  invested more funds and believed they were making money trading on the platform. But when they tried to withdraw some funds, the platform said their account was frozen and demanded a fee to unfreeze it. The victim paid, but when they tried to make another withdrawal, the platform said their account had been flagged for money laundering and inside trading and demanded a “Risk Verification Fee”. The resident has not paid the fee and has been unable to access their funds on the platform. The website is no longer operational.",
+    "reported_scam_type": "Fraudulent Trading Platform | Pig Butchering Scam",
+    "scam_types": [
+      "fraudulent_trading_platform"
+    ],
+    "other_scam_types": [],
+    "channels": [
+      "whatsapp",
+      "linkedin"
+    ],
+    "tactics": [
+      "withdrawal_blocked",
+      "fake_fees"
+    ],
+    "domains": [
+      "Toplomarketcn.com"
+    ],
+    "wallet_addresses": [],
+    "cryptocurrencies": [],
+    "loss_amount_usd": null,
+    "demanded_amount_usd": null
+  },
+  {
+    "case_id": "DFPI-0045",
+    "complaint_text": "A California resident reports that they opened an account on the crypto asset trading platform operating at okcbxfa.vip and transferred cryptocurrency to the platform. However, the resident was unable to withdraw their funds from the platform and the website is no longer operational.",
+    "reported_scam_type": "Fraudulent Trading Platform",
+    "scam_types": [
+      "fraudulent_trading_platform"
+    ],
+    "other_scam_types": [],
+    "channels": [],
+    "tactics": [
+      "withdrawal_blocked"
+    ],
+    "domains": [
+      "okcbxfa.vip"
+    ],
+    "wallet_addresses": [],
+    "cryptocurrencies": [],
+    "loss_amount_usd": null,
+    "demanded_amount_usd": null
+  },
+  {
+    "case_id": "DFPI-0046",
+    "complaint_text": "A California resident reports meeting an individual on a dating app, who after a few days, asked to move the conversation to WhatsApp then Telegram. At some point, the friend brought up the topic of investing in crypto assets, and introduced the victim to the crypto asset trading platform, CoinCommunity, operating at concommunity.top. After performing several trades on the platform, the victim attempted to withdraw their funds but the platform denied the withdrawal request unless the victim first paid “taxes” and “fees”. The victim has been unable to recover their funds from the platform and the website is no longer operational. The victim reports they lost their life savings.",
+    "reported_scam_type": "Fraudulent Trading Platform | Pig Butchering Scam",
+    "scam_types": [
+      "fraudulent_trading_platform"
+    ],
+    "other_scam_types": [],
+    "channels": [
+      "whatsapp",
+      "telegram",
+      "dating_app"
+    ],
+    "tactics": [
+      "withdrawal_blocked",
+      "fake_fees"
+    ],
+    "domains": [
+      "concommunity.top"
+    ],
+    "wallet_addresses": [],
+    "cryptocurrencies": [],
+    "loss_amount_usd": null,
+    "demanded_amount_usd": null
+  },
+  {
+    "case_id": "DFPI-0047",
+    "complaint_text": "A California resident reports meeting an individual online via WhatsApp. At some point the conversation turned to investing in crypto assets, and the individual introduced the victim to the crypto asset trading platform operating at coinmatr.com. After investing crypto asset onto the platform, the resident tried to withdraw their funds but the platform demanded a series of fees. The resident has been unable to recover their funds from the platform and the website is no longer operational.",
+    "reported_scam_type": "Fraudulent Trading Platform | Pig Butchering Scam",
+    "scam_types": [
+      "fraudulent_trading_platform"
+    ],
+    "other_scam_types": [],
+    "channels": [
+      "whatsapp"
+    ],
+    "tactics": [
+      "withdrawal_blocked",
+      "fake_fees"
+    ],
+    "domains": [
+      "coinmatr.com"
+    ],
+    "wallet_addresses": [],
+    "cryptocurrencies": [],
+    "loss_amount_usd": null,
+    "demanded_amount_usd": null
+  },
+  {
+    "case_id": "DFPI-0048",
+    "complaint_text": "A California resident reports on their experience with Mining Steps, which offered a crypto mining investment opportunity at miningsteps.com. The resident invested, and was able to initially withdraw funds from the website. But now the website is no longer active, and the resident has been unable to recover their funds.",
+    "reported_scam_type": "Liquidity Mining Scam",
+    "scam_types": [],
+    "other_scam_types": [],
+    "channels": [],
+    "tactics": [
+      "withdrawal_blocked"
+    ],
+    "domains": [
+      "miningsteps.com"
+    ],
+    "wallet_addresses": [],
+    "cryptocurrencies": [],
+    "loss_amount_usd": null,
+    "demanded_amount_usd": null
+  },
+  {
+    "case_id": "DFPI-0049",
+    "complaint_text": "A California resident reports receiving a job offer online from someone claiming to work for a well-known recruiting firm. The solicitor said the resident could earn money by completing certain job tasks on Telegram and gave them a web domain, creatordblos.com, to sign up. But first, the victim had to send crypto assets to the solicitor’s wallet address. The victim did, but did not receive any work, and has not been able to recover their funds. The website is no longer operational. All told, the victim lost $700.",
+    "reported_scam_type": "Crypto Job Scam",
+    "scam_types": [],
+    "other_scam_types": [],
+    "channels": [
+      "telegram"
+    ],
+    "tactics": [],
+    "domains": [
+      "creatordblos.com"
+    ],
+    "wallet_addresses": [],
+    "cryptocurrencies": [
+      "SOL"
+    ],
+    "loss_amount_usd": null,
+    "demanded_amount_usd": null
+  },
+  {
+    "case_id": "DFPI-0050",
+    "complaint_text": "A California resident was approached online by someone offering an investment opportunity that promised high returns for investing in crypto assets. The solicitor invited the resident to a telegram channel called Celtic Financial Institute (CFI) (also operating at www.cfiled.com) where members of CFI helped each other to trade on the crypto asset trading platform operating at www.skeeapp.com. Following the CFI members' lead, the victim opened an account on the platform and began trading.  At one point, the victim believed their account had grown to more than $1 million. Encouraged, the victim followed CFI members’ advice and invested in several Initial Coin Offerings (ICOs) and believed their profits had grown to more than $25 million. But when the victim tried to withdraw funds, the platform said they needed to go to another platform which would directly send their profits back into their personal bank account. The victim followed the instructions, and the new platform gave assurance that the funds were in transit through a Swiss bank. Then, the platform said that the funds were frozen at the Swiss bank, and demanded the victim pay $250,000 for “compliance fees”. The victim has been unable to recover their funds from the platform and the websites are no longer operational.",
+    "reported_scam_type": "Fraudulent Trading Platform",
+    "scam_types": [
+      "fraudulent_trading_platform"
+    ],
+    "other_scam_types": [],
+    "channels": [
+      "telegram"
+    ],
+    "tactics": [
+      "withdrawal_blocked",
+      "fake_fees"
+    ],
+    "domains": [
+      "www.cfiled.com",
+      "www.skeeapp.com"
+    ],
+    "wallet_addresses": [],
+    "cryptocurrencies": [
+      "SOL"
+    ],
+    "loss_amount_usd": null,
+    "demanded_amount_usd": null
+  }
+]
